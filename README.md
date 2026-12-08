@@ -61,6 +61,12 @@ Everything in the skills that names a group, a file layout or a wrapper is an ex
   access token per consumer.
 - For Password Manager items: the [`bw` CLI](https://bitwarden.com/help/cli/), unlocked by the person.
 
+## Contributing
+
+Development happens in the maintainers' canonical repository; this GitHub repository is a mirror of it and is
+not edited directly. Issues and pull requests are welcome here: the maintainers apply an accepted pull request
+in the canonical repository, and the change then appears here through the mirror.
+
 ## Disclaimer
 
 This project is not affiliated with, endorsed by or sponsored by Bitwarden, Inc. "Bitwarden" is a trademark of its
